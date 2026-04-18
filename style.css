@@ -1,0 +1,285 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Inter", sans-serif;
+    color: #282626;
+}
+
+.container {
+  width: 1460px;
+  margin: 0 auto; 
+  background-color: #abaaab; 
+}
+
+.head {
+    margin-top: 0px;
+    height: 140px;
+    position: relative;
+    background-color: #665f5f;
+    color: #ddd8d8;
+}
+ 
+/* <h1 class="head-h1">BİYOLOJİ KURDU</h1> */
+.head-h1 {
+    margin-top: 60px;
+    margin-left: 40%;
+    position: absolute;
+}
+/* ===============================*/
+
+.nav {
+    display: flex;
+    width: 100%;
+    height: 60px;
+    background-color: #383333;
+    
+}
+
+.nav ul li {
+    margin-top: -15px;
+    float: left;
+    list-style-type: none; 
+}
+
+ul li a {
+    list-style: none;  
+    display:inline-block;
+    padding: 4px 6px;
+    border: none;
+    border-radius: 4px;
+}
+
+ul li a:hover {
+  background-color: #8d8787;
+  border-radius: 4px;
+}
+
+a { 
+    text-decoration: none;
+    color: white;
+    background-color: #5a5656;
+    border-radius: 6px;
+}
+
+
+header, section {
+  margin-bottom: 48px;
+}
+
+
+
+header {
+    margin-left: 40px;
+    display: grid; 
+    grid-template-columns: auto auto auto;
+    column-gap: 80px;
+}
+
+ 
+
+.header-text-box {
+    margin-top: 100px;
+    align-self: center;
+}
+
+/* <div class="header-text-box">
+  <h1>“Canlıların Dili Biyoloji!”</h1> */
+.header-text-box h1 {
+    margin-left: 40px;
+    margin-bottom: 48px;    
+}
+
+/* Canlıları inceleyen bilim dalı biyolojidir. Biyoloji, Yunanca “hayat” anlamına gelen
+ bios ile “bilim=inceleme” anlamına gelen logos kelimelerinin birleşmesiyle oluşmuştur. 
+ Biyoloji, canlı organizmaların yapılarını, işleyişlerini ve yaşam döngülerini incele */
+.header-text {
+    margin-left: 40px;
+    margin-bottom: 48px;
+} 
+
+.img1 {
+    width: 100%;  
+    margin-top: 80px;
+    margin-bottom: 48px;   
+}
+/* ========================================== */
+
+.bolum1 {
+    margin-left: 40px;
+    display: grid; 
+    grid-template-columns: auto auto auto;
+    column-gap: 120px;
+}
+
+.img2 {
+    margin-left: 40px;
+    width: 100%;
+    margin-bottom: 48px;
+}
+
+.link {
+    display: flex;
+    margin-top: 20px;
+    background-color: #716c6c;
+    border: none;
+    width: 15%;
+    padding: 6px 8px;
+}
+
+.link:hover {
+    background-color: #ddd8d8;
+    color: #1f1d1d;
+}
+/* =========================================== */
+
+.bolum2 {
+    margin-left: 40px;
+    display: grid;
+    grid-template-columns: auto;
+    column-gap: 100px;
+    margin-bottom: 24px;
+}
+
+.icon-1 {
+    margin-left: 40px;
+    margin-top: 24px;
+    stroke: #443f3f; 
+    width: 32px;
+    height: 32px;
+}
+
+/* <h3>Biyoloji Dersine Nasıl Çalışılmalıdır?</h3>*/
+h3 {
+    margin-top: -24px;
+    margin-left: 90px;
+}
+
+/* icon parağrafi css */
+ul {
+    margin-top: 30px;
+    margin-left: 40px;
+    margin-bottom: 30px;
+}
+
+li {
+    margin: 20px;
+}
+
+/*==================================*/
+
+/* <Strong>Biyoloji, canlı organizmaların yapılarını, işleyişlerini ve yaşam döngülerini inceler. Bu 
+ derse çalışmak için bazı yöntemler şunlardır:</strong> */
+
+.bolum3-açıklama
+ {
+    margin-left: 40px;
+    margin-bottom: 48px;
+}
+
+.bolum3 {
+    margin-left: 40px;
+    width: 95%;
+    display: grid;
+    grid-template-columns: auto auto auto auto auto auto;
+    column-gap: 30px;
+}
+
+
+/* ==========================================================*/
+
+.bolum4 {
+    display: grid;
+    grid-template-columns: auto auto auto auto;
+    column-gap: 40px;
+    margin-top: 160px;
+    margin-left: 40px;
+}
+
+.bolum4 img {
+    margin-top: 30px;
+    margin-left: 20px;
+    width: 200px;
+    margin-bottom: 20px;
+}
+
+.img3 {
+    
+    width: 100%;
+    margin-bottom: 24px;
+}
+
+.img4 {
+    width: 100%;
+    margin-bottom: 24px;
+}
+
+.img5 {
+    width: 100%;
+    margin-bottom: 24px;
+}
+
+.img6 {
+    width: 100%;
+    margin-bottom: 24px;
+}
+
+
+.bolum4 a {
+    display: flex;
+    margin-left: 20px;
+    width: 200px;
+    padding: 6px 8px;
+    margin-bottom: 20px;
+    background: #6c6363; 
+    border-radius: 6px;
+}
+
+.bolum4 a:hover {
+    background-color: #b1a9a9;
+    color: #0d0c0c;;
+}
+
+.img3 {
+    margin-left: 15px;
+    margin-top: -20px;
+    width: 240px;
+    background-color: #746f74;
+    border-radius: 8px;
+    box-shadow: 6px 6px #a6a0a0;
+}
+
+.img4 {
+    margin-left: 15px;
+    margin-top: -20px;
+    width: 240px;
+    background-color: #746f74;
+    border-radius: 8px;
+    box-shadow: 6px 6px #a6a0a0;    
+}
+
+.img5 {
+    margin-left: 15px;
+    margin-top: -20px;
+    width: 240px;
+    background-color: #746f74;
+    border-radius: 8px;
+    box-shadow: 6px 6px #a6a0a0;
+}
+
+.img6 {
+    margin-left: 15px;
+    margin-top: -20px;
+    width: 240px;
+    background-color: #746f74;
+    border-radius: 8px;
+    box-shadow: 6px 6px #a6a0a0;
+}
+
+footer {
+    padding: 40px;
+    margin-bottom: 48px;
+}
